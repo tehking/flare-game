@@ -1,0 +1,2 @@
+description=Minimal overlay that loads one SVG as the title logo.
+game=flare-game
